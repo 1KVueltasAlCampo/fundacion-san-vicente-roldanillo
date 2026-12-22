@@ -629,12 +629,6 @@ a:hover {
   }
 }
 
-.pendiente {
-  background: #fff1a8;
-  padding: 0 0.25em;
-  border-radius: 4px;
-}
-
 /* ---------- Componentes de la primera versión ---------- */
 .etiqueta-oscura {
   color: var(--terracota);
@@ -647,10 +641,6 @@ a:hover {
   clip-path: inset(50%);
   white-space: nowrap;
 }
-.tenue {
-  color: var(--gris);
-}
-
 .destacado {
   margin: 1.5rem 0;
   padding: 1rem 1.25rem;
@@ -861,45 +851,7 @@ a:hover {
 .tabla tr:last-child td {
   border-bottom: 0;
 }
-.documentos {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: grid;
-  gap: 0.6rem;
-}
-.documentos li {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
-  background: var(--blanco);
-  border: 1px solid var(--linea);
-  border-radius: 12px;
-  padding: 0.8rem 1rem;
-}
-.documentos .estado {
-  flex: none;
-  font-size: 0.85rem;
-  color: var(--gris);
-  background: var(--arena);
-  border-radius: 999px;
-  padding: 0.2rem 0.7rem;
-}
 
-/* Equipo */
-.foto-pendiente {
-  display: grid;
-  place-items: center;
-  border: 2px dashed var(--linea);
-  background: var(--crema);
-  color: var(--gris);
-  text-align: center;
-  padding: 2rem;
-}
-.foto-pendiente p {
-  margin: 0;
-}
 
 /* Noticias */
 .tarjeta-foto time {
@@ -921,21 +873,12 @@ a:hover {
 .tarjeta a {
   overflow-wrap: anywhere;
 }
-.nota-borrador {
-  margin: 0.75rem 0 0;
-  font-size: 0.88rem;
-  background: #fff1a8;
-  color: #4a3b00;
-  padding: 0.4rem 0.7rem;
-  border-radius: 8px;
-}
 
-/* Aviso de borrador: se quita al publicar la versión oficial */
-.aviso-borrador {
-  margin: 0;
-  padding: 0.55rem 1.25rem;
-  text-align: center;
-  font-size: 0.95rem;
-  background: #fff1a8;
-  color: #4a3b00;
+/* Dato que falta validar con la fundación */
+.por-confirmar {
+  font-family: var(--texto);
+  font-size: 0.85rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  opacity: 0.7;
 }

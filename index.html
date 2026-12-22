@@ -14,7 +14,6 @@
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
-  <p class="aviso-borrador" role="note"><strong>Vista previa en construcción.</strong> Este todavía no es el sitio oficial de la fundación y algunos datos están por confirmar.</p>
 
   <header class="encabezado">
     <div class="contenedor">
@@ -257,7 +256,7 @@
             <dl>
               <dt>Banco</dt>
               <dd>Bancolombia · Cuenta corriente</dd>
-              <dt>Número de cuenta</dt>
+              <dt>Número de cuenta <span class="por-confirmar">[por confirmar]</span></dt>
               <dd class="numero" id="numero-cuenta">732 859 3527</dd>
               <dt>A nombre de</dt>
               <dd>Centro de Bienestar del Anciano San Vicente de Paúl</dd>
@@ -265,7 +264,6 @@
             <button class="boton copiar" type="button" data-copiar="numero-cuenta-solo" data-estado="estado-copia">Copiar número</button>
             <span id="numero-cuenta-solo" hidden>7328593527</span>
             <p class="estado-copia" id="estado-copia" role="status"></p>
-            <p class="nota-borrador">Borrador: número tomado del sitio anterior, falta que la fundación lo confirme.</p>
           </div>
 
           <div class="tarjeta">
@@ -318,21 +316,21 @@
         <div class="intro">
           <span class="etiqueta etiqueta-oscura">Transparencia</span>
           <h2>Cuentas claras, puertas abiertas</h2>
-          <p>Somos de la comunidad. Por eso publicamos quién toma las decisiones, cómo se elige y en qué usamos cada peso que recibimos.</p>
+          <p>Somos de la comunidad. Te contamos quién toma las decisiones, cómo se elige y quién responde por las cuentas.</p>
         </div>
 
         <div class="gobierno">
           <article class="tarjeta">
             <h3>Asamblea de benefactores</h3>
-            <p>Los benefactores son los dueños de la fundación. Se reúnen en asamblea, con convocatoria pública, y eligen por votación a la junta directiva.</p>
+            <p>Los benefactores son los dueños de la fundación. Se reúnen en asamblea, previa convocatoria, y eligen por votación a la junta directiva.</p>
           </article>
           <article class="tarjeta">
             <h3>Junta directiva</h3>
-            <p>Siete miembros: representante legal, vicepresidencia, tesorería y vocales. Dirige la fundación y aprueba el uso de los recursos.</p>
+            <p>Siete miembros: representante legal, vicepresidencia, tesorería y vocales. Tiene a su cargo el direccionamiento y el funcionamiento de la fundación.</p>
           </article>
           <article class="tarjeta">
             <h3>Dirección</h3>
-            <p>Gestiona los recursos y coordina al equipo. <strong>La directora no maneja dinero.</strong> Los pagos los hacen solo la representante legal y el contador, y se revisan con el revisor fiscal.</p>
+            <p>Coordina al equipo de trabajo, acompaña a las familias y gestiona los recursos y las donaciones que sostienen la fundación.</p>
           </article>
         </div>
 
@@ -343,23 +341,24 @@
               <caption class="visualmente-oculto">Miembros de la junta directiva</caption>
               <thead><tr><th scope="col">Cargo</th><th scope="col">Nombre</th></tr></thead>
               <tbody>
-                <tr><td>Representante legal</td><td class="tenue">Por publicar</td></tr>
-                <tr><td>Vicepresidencia</td><td class="tenue">Por publicar</td></tr>
-                <tr><td>Tesorería</td><td class="tenue">Por publicar</td></tr>
-                <tr><td>Vocales (4)</td><td class="tenue">Por publicar</td></tr>
+                <tr><td>Representante legal</td><td><span class="por-confirmar">[por confirmar]</span></td></tr>
+                <tr><td>Vicepresidencia</td><td><span class="por-confirmar">[por confirmar]</span></td></tr>
+                <tr><td>Tesorería</td><td><span class="por-confirmar">[por confirmar]</span></td></tr>
+                <tr><td>Vocales (4)</td><td><span class="por-confirmar">[por confirmar]</span></td></tr>
               </tbody>
             </table>
-            <p class="tenue">Elegida en la asamblea de benefactores del <span class="pendiente">fecha por confirmar</span>.</p>
           </div>
           <div>
-            <h3>Documentos</h3>
-            <ul class="documentos">
-              <li><span>Estados financieros · trimestre 3 de 2026</span><span class="estado">Próximamente</span></li>
-              <li><span>Informe de gestión 2025</span><span class="estado">Próximamente</span></li>
-              <li><span>Acta de elección de la junta directiva</span><span class="estado">Próximamente</span></li>
-              <li><span>Convocatoria a la próxima asamblea</span><span class="estado">Próximamente</span></li>
-              <li><span>Certificado de existencia y representación legal</span><span class="estado">Próximamente</span></li>
-            </ul>
+            <h3>Manejo de las cuentas</h3>
+            <table class="tabla">
+              <caption class="visualmente-oculto">Responsables de las cuentas y sus funciones</caption>
+              <thead><tr><th scope="col">Cargo</th><th scope="col">Función</th></tr></thead>
+              <tbody>
+                <tr><td>Representante legal</td><td>Atiende los asuntos legales y realiza los pagos junto con el contador.</td></tr>
+                <tr><td>Contador</td><td>Lleva la contabilidad y prepara los informes financieros.</td></tr>
+                <tr><td>Revisor fiscal</td><td>Revisa las cuentas de la fundación.</td></tr>
+              </tbody>
+            </table>
           </div>
         </div>
       </div>
@@ -375,8 +374,8 @@
           <p><strong>Claudia Jaramillo</strong>, directora.</p>
           <p>Nos apoyan las <strong>Voluntarias Vicentinas de la Caridad</strong>, que fundaron esta casa en 1976 y organizan las actividades para recaudar fondos.</p>
         </div>
-        <div class="foto foto-pendiente">
-          <p>Aquí va la foto de todo el equipo</p>
+        <div class="foto">
+          <img src="img/fotos/actividad-mesa.webp" alt="Residentes y acompañantes en una actividad alrededor de una mesa" width="1152" height="864" loading="lazy">
         </div>
       </div>
     </section>
@@ -431,7 +430,7 @@
             </li>
             <li>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>
-              <div><strong>Teléfono y WhatsApp</strong><span class="pendiente">Número por confirmar</span></div>
+              <div><strong>Teléfono y WhatsApp</strong><span class="por-confirmar">[por confirmar]</span></div>
             </li>
             <li>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
@@ -439,7 +438,7 @@
             </li>
             <li>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-              <div><strong>Horario de atención</strong>Lunes a viernes, 8:00 a. m. a 12:00 m. y 2:00 a 5:00 p. m.<br>Sábados, 8:00 a. m. a 12:00 m. <span class="pendiente">por confirmar</span></div>
+              <div><strong>Horario de atención <span class="por-confirmar">[por confirmar]</span></strong>Lunes a viernes, 8:00 a. m. a 12:00 m. y 2:00 a 5:00 p. m.<br>Sábados, 8:00 a. m. a 12:00 m.</div>
             </li>
           </ul>
         </div>
